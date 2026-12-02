@@ -1,6 +1,6 @@
 @echo off
 set DB_USER=root
-set DB_PASS=Marwa@000ajj@.
+set DB_PASS=mot_de_passe
 set DB_NAME=shop_db
 set BACKUP_DIR=C:\backups\mysql
 set DATE=%date:~6,4%%date:~3,2%%date:~0,2%_%time:~0,2%%time:~3,2%
