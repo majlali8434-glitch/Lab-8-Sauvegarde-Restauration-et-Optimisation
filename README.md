@@ -62,4 +62,14 @@
 
 <img width="1887" height="735" alt="image" src="https://github.com/user-attachments/assets/ab7a10d3-6db0-489a-b71d-e97d253bb166" />
 
+## 7.Introduction à l'optimisation des requêtes avec EXPLAIN
+
+<img width="1877" height="1027" alt="image" src="https://github.com/user-attachments/assets/61bca59a-a851-4eee-a0a8-ebefa635b4fc" />
+
+## 8.Créer un index sur orders(status) et vérifier l'optimisation
+
+<img width="1892" height="1042" alt="image" src="https://github.com/user-attachments/assets/14d62be6-a4ac-4fdd-a036-4255cfcd7248" />
+
+
+
 
