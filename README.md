@@ -34,5 +34,32 @@
      etape 3 verification : 
 <img width="1875" height="1067" alt="image" src="https://github.com/user-attachments/assets/91cd35c2-dfbe-4fa9-ab84-927910bf707c" />
 
-## 5.
-  
+## 5.1 : Simuler l'incident (Suppression de shop_db)
+
+<img width="1872" height="1000" alt="image" src="https://github.com/user-attachments/assets/13990cc2-706b-4f78-9d21-26d4a4f01fbc" />
+
+## 5.2 : Exécuter la restauration depuis le fichier de sauvegarde
+     etape 1:
+<img width="1911" height="1071" alt="image" src="https://github.com/user-attachments/assets/3ad1f33e-846b-42e6-a2c1-3a79fe5737ff" />
+
+     etape 2 : 
+<img width="1362" height="807" alt="image" src="https://github.com/user-attachments/assets/dab8c2c5-80b9-4e3b-8b50-80df24997687" />
+
+     etape 3:
+<img width="1907" height="1006" alt="image" src="https://github.com/user-attachments/assets/089f207b-9228-4fa0-bf8c-d0312513df69" />
+
+
+## 5.3 : Vérifier la restauration des données
+
+<img width="1885" height="967" alt="image" src="https://github.com/user-attachments/assets/ec431d91-77b4-42bb-b29c-7026441c40b0" /> 
+
+## 6.Automatiser les sauvegardes avec Cron (Script Bash & Planification)
+
+<img width="1902" height="1078" alt="Capture d&#39;écran 2026-12-02 224000" src="https://github.com/user-attachments/assets/1c6bfa5f-b456-4c5a-9cac-90fd443a39bf" />
+
+<img width="1882" height="1078" alt="Capture d&#39;écran 2026-12-02 224424" src="https://github.com/user-attachments/assets/086e0bb7-ca4b-40ad-b7cc-d22ddb0c8979" />
+
+
+<img width="1887" height="735" alt="image" src="https://github.com/user-attachments/assets/ab7a10d3-6db0-489a-b71d-e97d253bb166" />
+
+
