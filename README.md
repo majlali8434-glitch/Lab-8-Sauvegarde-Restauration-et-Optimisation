@@ -23,5 +23,16 @@
 
   <img width="1912" height="1037" alt="image" src="https://github.com/user-attachments/assets/f67adbd4-774a-4b2e-b627-61b86bdb4f0d" />
 
+## 4.Sauvegarde de tables spécifiques et options avancées
 
+     etape 1: 
+<img width="1917" height="1076" alt="image" src="https://github.com/user-attachments/assets/16951d62-2de6-477b-bdef-fe2646795061" />
+
+     etape 2:
+<img width="1881" height="947" alt="image" src="https://github.com/user-attachments/assets/ee17463e-0a97-43f1-bcdf-21277cd8d584" />
+
+     etape 3 verification : 
+<img width="1875" height="1067" alt="image" src="https://github.com/user-attachments/assets/91cd35c2-dfbe-4fa9-ab84-927910bf707c" />
+
+## 5.
   
